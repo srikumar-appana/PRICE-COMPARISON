@@ -1,0 +1,167 @@
+{% load static %}
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Price Comparison</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}" />
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        padding: 20px;
+      }
+
+      .container {
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        padding: 50px 40px;
+        max-width: 600px;
+        width: 100%;
+        text-align: center;
+      }
+
+      h1 {
+        color: #333;
+        margin: 0 0 10px 0;
+        font-size: 2.5em;
+      }
+
+      .subtitle {
+        color: #666;
+        margin-bottom: 30px;
+        font-size: 1.1em;
+      }
+
+      form {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 30px;
+      }
+
+      input[type="text"] {
+        flex: 1;
+        padding: 15px 20px;
+        border: 2px solid #e0e0e0;
+        border-radius: 8px;
+        font-size: 1em;
+        transition: border-color 0.3s;
+      }
+
+      input[type="text"]:focus {
+        outline: none;
+        border-color: #667eea;
+      }
+
+      button {
+        padding: 15px 30px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 1em;
+        font-weight: 600;
+        cursor: pointer;
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s;
+      }
+
+      button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+      }
+
+      button:active {
+        transform: translateY(0);
+      }
+
+      .examples {
+        background: #f5f7ff;
+        border-radius: 10px;
+        padding: 20px;
+        margin-top: 30px;
+      }
+
+      .examples h3 {
+        color: #333;
+        margin-top: 0;
+        font-size: 1.1em;
+      }
+
+      .example-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+      }
+
+      .example-list a {
+        padding: 8px 15px;
+        background: white;
+        border: 1px solid #ddd;
+        border-radius: 20px;
+        text-decoration: none;
+        color: #667eea;
+        font-size: 0.95em;
+        transition: all 0.3s;
+      }
+
+      .example-list a:hover {
+        background: #667eea;
+        color: white;
+        border-color: #667eea;
+      }
+
+      @media (max-width: 600px) {
+        .container {
+          padding: 30px 20px;
+        }
+
+        h1 {
+          font-size: 1.8em;
+        }
+
+        form {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>💰 Price Comparison</h1>
+      <p class="subtitle">Find the best deals across multiple stores</p>
+
+      <form action="{% url 'search' %}" method="GET">
+        <input
+          type="text"
+          name="product"
+          placeholder="Search for a product..."
+          required
+          autocomplete="off"
+        />
+        <button type="submit">Search</button>
+      </form>
+
+      <div class="examples">
+        <h3>Try searching for:</h3>
+        <div class="example-list">
+          <a href="{% url 'search' %}?product=vivo+t3+5g">Vivo T3 5G</a>
+          <a href="{% url 'search' %}?product=iphone+14">iPhone 14</a>
+          <a href="{% url 'search' %}?product=laptop">Laptop</a>
+          <a href="{% url 'search' %}?product=headphones">Headphones</a>
+          <a href="{% url 'search' %}?product=smartwatch">Smartwatch</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

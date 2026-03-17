@@ -1,0 +1,92 @@
+[
+  {
+    "name": "vivo t3 5g",
+    "store": "Amazon",
+    "price": "₹19,999",
+    "link": "https://amazon.in/s?k=vivo+t3+5g"
+  },
+  {
+    "name": "vivo t3 5g",
+    "store": "Flipkart",
+    "price": "₹18,999",
+    "link": "https://flipkart.com/search?q=vivo+t3+5g"
+  },
+  {
+    "name": "vivo t3 5g",
+    "store": "Meesho",
+    "price": "₹18,500",
+    "link": "https://meesho.com/search?q=vivo+t3+5g"
+  },
+  {
+    "name": "iphone 14",
+    "store": "Amazon",
+    "price": "₹79,999",
+    "link": "https://amazon.in/s?k=iphone+14"
+  },
+  {
+    "name": "iphone 14",
+    "store": "Flipkart",
+    "price": "₹76,999",
+    "link": "https://flipkart.com/search?q=iphone+14"
+  },
+  {
+    "name": "iphone 14",
+    "store": "Meesho",
+    "price": "₹75,000",
+    "link": "https://meesho.com/search?q=iphone+14"
+  },
+  {
+    "name": "laptop",
+    "store": "Amazon",
+    "price": "₹45,999",
+    "link": "https://amazon.in/s?k=laptop"
+  },
+  {
+    "name": "laptop",
+    "store": "Flipkart",
+    "price": "₹43,999",
+    "link": "https://flipkart.com/search?q=laptop"
+  },
+  {
+    "name": "laptop",
+    "store": "Meesho",
+    "price": "₹42,500",
+    "link": "https://meesho.com/search?q=laptop"
+  },
+  {
+    "name": "headphones",
+    "store": "Amazon",
+    "price": "₹3,999",
+    "link": "https://amazon.in/s?k=headphones"
+  },
+  {
+    "name": "headphones",
+    "store": "Flipkart",
+    "price": "₹3,499",
+    "link": "https://flipkart.com/search?q=headphones"
+  },
+  {
+    "name": "headphones",
+    "store": "Meesho",
+    "price": "₹2,999",
+    "link": "https://meesho.com/search?q=headphones"
+  },
+  {
+    "name": "smartwatch",
+    "store": "Amazon",
+    "price": "₹8,999",
+    "link": "https://amazon.in/s?k=smartwatch"
+  },
+  {
+    "name": "smartwatch",
+    "store": "Flipkart",
+    "price": "₹7,999",
+    "link": "https://flipkart.com/search?q=smartwatch"
+  },
+  {
+    "name": "smartwatch",
+    "store": "Meesho",
+    "price": "₹7,500",
+    "link": "https://meesho.com/search?q=smartwatch"
+  }
+]
